@@ -1,6 +1,12 @@
 # Editor configuration, see https://editorconfig.org
 root = true
-
+class main{
+public static void main(String [] args){
+int a = 80:
+int b = 78:
+public sttaic void main (String [] args ){
+sc. close():
+}
 [*]
 charset = utf-8
 indent_style = space
